@@ -5,7 +5,7 @@
 
 Most attrition tools hand you a number. StaySignal hands you the number, the reasons behind it, the margin of error around it, and a frank account of where it fails. It pits three predictive models against each other on held-out data, explains the winner with SHAP, stress-tests the risk bands, and checks how the model treats different employee groups.
 
-**Live demo:** _add your Streamlit link here_ (runs on clearly labelled synthetic data)
+**Live demo:** https://staysignal.streamlit.app/ 
 
 ![StaySignal workbench](docs/dashboard.png)
 _Screenshot from the built-in synthetic demo data. Its patterns are planted and say nothing about real employees._
